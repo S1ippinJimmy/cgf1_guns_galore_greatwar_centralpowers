@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="CGF1_MWP_Pistol_T2">
+		<defName>CGF1_MWP_Mauser_C96_Red9_Nickel_Long_</defName>
+		<label>Mauser C96 Red 9 Nickel Long</label>
+		<description>Caliber: 9x19mm Parabellum. 10-round internal mag. Semi-Automatic.
+		
+The Mauser C96 is a semi-automatic handgun designed by Fidel, Friedrich, and Josef Feederle in the 1890s. Produced initially by Mauser (and given its name by Paul Mauser himself) and later copied by many other entities, the C96 is iconic for being among the first widespread commercial semi-automatic handguns. Despite being acquired or tested in some form by almost every developed country at one point or another, the C96 pistol was never formally adopted by any military force; nevertheless, the C96 saw widespread use in military conflicts for over a half-century, and was also reasonably successful in private sales.
+
+The so-called "Red 9" pistols, also known as the "Prussian contract" Mausers, are a series of over 100,000 C96 pistols chambered in 9mm Para contracted for use by the German Army during WWI. Most (but not all) C96s in this contract had a '9' symbol burned into the grips and then painted red (or sometimes black) to make the handguns distinct from 7.63 caliber C96 pistols that were also in use. This is a rare version with an exceptionally long barrel.</description>
+		<graphicData>
+			<texPath>CGF1/Gun/Mauser_C96_Red9_Nickel_Long</texPath>
+			<drawSize>0.98</drawSize>
+			<drawOffsetNorth MayRequire="CarnySenpai.EnableOversizedWeapons">(0.2,0.0,-0.07)</drawOffsetNorth>
+			<drawOffsetSouth MayRequire="CarnySenpai.EnableOversizedWeapons">(0.2,0.0,-0.07)</drawOffsetSouth>
+			<drawOffsetEast MayRequire="CarnySenpai.EnableOversizedWeapons">(0.2,0.0,-0.07)</drawOffsetEast>
+			<drawOffsetWest MayRequire="CarnySenpai.EnableOversizedWeapons">(-0.2,0.0,-0.07)</drawOffsetWest>
+		</graphicData>
+		<rotatable>true</rotatable> <!-- Temp -->
+		<uiIconScale>1.4</uiIconScale>
+		<recipeMaker>
+			<recipeUsers>
+				<li>CGF1_MWP_Building_Gunsmith</li>
+			</recipeUsers>
+			<researchPrerequisite>CGF1_MWP_Research_T6_GreatWarFirearms</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<costList>
+			<Steel>45</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<WorkToMake>7500</WorkToMake>
+			<Mass>2.2</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.40</AccuracyMedium>
+			<AccuracyLong>0.30</AccuracyLong>
+			<RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+		</statBases>
+		<equippedAngleOffset>40</equippedAngleOffset>
+		<weaponTags>
+			<li>CGF1_Pistol_Civilian</li>
+			<li>CGF1_Pistol_Military</li>
+			<li>CGF1_Pistol_Old</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers</li>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers_Pistol</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>CGF1_MWP_Bullet_9x19mmParabellum_Pistol</defaultProjectile>
+				<warmupTime>0.35</warmupTime>
+				<range>25.9</range>
+				<soundCast>CGF1_MWP_SFX_Pistol3</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="issaczhuang.muzzleflash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(1.0,1.0)</drawSize>
+				<offsets>
+					<li>(0.52,0.10)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+		<generateCommonality>0.0125</generateCommonality> <!-- Rare -->
+		<thingSetMakerTags>
+			<li>CGF1_GunsGalore_RewardAncient_Prototype</li>
+		</thingSetMakerTags>
+	</ThingDef>
+</Defs>

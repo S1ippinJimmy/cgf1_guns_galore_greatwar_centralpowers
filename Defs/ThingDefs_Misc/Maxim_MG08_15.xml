@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="CGF1_MWP_GPMG_T2">
+		<defName>CGF1_MWP_Maxim_MG08_15_</defName>
+		<label>Maxim MG-08/15</label>
+		<description>Caliber: 7.92x57mm Mauser. 250-round belt link. Select-Fire.</description>
+		<graphicData>
+			<texPath>CGF1/Gun/Maxim_MG08_15</texPath>
+			<drawSize>1.13</drawSize>
+			<drawOffsetNorth MayRequire="CarnySenpai.EnableOversizedWeapons">(0.05,0.0,-0.07)</drawOffsetNorth>
+			<drawOffsetSouth MayRequire="CarnySenpai.EnableOversizedWeapons">(0.05,0.0,-0.07)</drawOffsetSouth>
+			<drawOffsetEast MayRequire="CarnySenpai.EnableOversizedWeapons">(0.05,0.0,-0.07)</drawOffsetEast>
+			<drawOffsetWest MayRequire="CarnySenpai.EnableOversizedWeapons">(-0.05,0.0,-0.07)</drawOffsetWest>
+		</graphicData>
+		<rotatable>true</rotatable> <!-- Temp -->
+		<recipeMaker>
+			<recipeUsers>
+				<li>CGF1_MWP_Building_Gunsmith</li>
+			</recipeUsers>
+			<researchPrerequisite>CGF1_MWP_Research_T6_GreatWarFirearms</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<costList>
+			<Steel>90</Steel>
+			<ComponentIndustrial>7</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<Mass>18</Mass>
+			<AccuracyTouch>0.40</AccuracyTouch>
+			<AccuracyShort>0.60</AccuracyShort>
+			<AccuracyMedium>0.60</AccuracyMedium>
+			<AccuracyLong>0.50</AccuracyLong>
+			<RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+		</statBases>
+		<equippedAngleOffset>40</equippedAngleOffset>
+		<weaponTags>
+			<li>CGF1_LMG_Military</li>
+			<li>CGF1_LMG_Military_Advanced</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers</li>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers_MG</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>CGF1_MWP_Bullet_792x57mmMauser_Auto</defaultProjectile>
+				<warmupTime>2.5</warmupTime>
+				<range>36.9</range>
+				<burstShotCount>8</burstShotCount>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<soundCast>CGF1_MWP_SFX_MG_Light6</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.6</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2.6</cooldownTime>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="issaczhuang.muzzleflash">
+				<def>MF_StandardMuzzleFalsh</def>
+				<drawSize>(1.0,1.0)</drawSize>
+				<offsets>
+					<li>(0.62,0.00)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+		<generateCommonality>0.5</generateCommonality> <!-- Abundant -->
+		<thingSetMakerTags>
+			<li>CGF1_GunsGalore_RewardAncient_Common</li>
+		</thingSetMakerTags>
+	</ThingDef>
+	
+</Defs>

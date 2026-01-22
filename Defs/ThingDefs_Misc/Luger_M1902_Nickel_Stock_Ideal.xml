@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="CGF1_MWP_PistolCarbine_SemiAuto_T1">
+		<defName>CGF1_MWP_Luger_M1902_Nickel_Stock_Ideal_</defName>
+		<label>Luger M1902 Nickel Stock Ideal</label>
+		<description>Caliber: 7.65x21mm Parabellum. 8-round detachable mag. Semi-Automatic.
+		
+The Luger is an iconic series of handguns designed by Georg Luger in the late 19th century. The Luger uses a toggle-lock short-recoil system originally derived from Hugo Borchardt's C93 pistol, which Georg Luger was tasked with improving upon in the mid-1890s while working at Deutsche Waffen- und Munitionsfabriken (DWM); the end result of these developments was the Parabellum pistol. The Luger proved to be successful with both military and commercial contracts, and was manufactured for over a half-century.
+
+This is a Model 1902 pistol that was produced by DWM for commercial sales. The Model 1902 was offered in both the 9x19mm and 7.65x21mm Para cartridges; this pistol is chambered in the latter. This model is fitted with an Ideal shoulder stock, a third-party combination holster/stock designed to mimic similar holsters used by cavalry troops (but was not commercially successful.)</description>
+		<graphicData>
+			<texPath>CGF1/Gun/Luger_M1902_Nickel_Stock_Ideal</texPath>
+			<drawSize>0.92</drawSize>
+		</graphicData>
+		<uiIconScale>1.4</uiIconScale>
+		<recipeMaker>
+			<recipeUsers>
+				<li>CGF1_MWP_Building_Gunsmith</li>
+			</recipeUsers>
+			<researchPrerequisite>CGF1_MWP_Research_T6_GreatWarFirearms</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<costList>
+			<Steel>40</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<WorkToMake>12500</WorkToMake>
+			<Mass>2.75</Mass>
+			<AccuracyTouch>0.85</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.45</AccuracyMedium>
+			<AccuracyLong>0.30</AccuracyLong>
+			<RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+		</statBases>
+		<equippedAngleOffset>40</equippedAngleOffset>
+		<weaponTags>
+			<li>CGF1_Pistol_Civilian</li>
+			<li>CGF1_Pistol_Military</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers</li>
+			<li>CGF1_GunsGalore_GreatWar_CentralPowers_Pistol</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>CGF1_MWP_Bullet_765x21mmParabellum_Pistol</defaultProjectile>
+				<warmupTime>0.8</warmupTime>
+				<range>25.9</range>
+				<soundCast>CGF1_GG_SFXR_Pistol4</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="issaczhuang.muzzleflash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(1.0,1.0)</drawSize>
+				<offsets>
+					<li>(0.45,0.12)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+		<generateCommonality>0.0125</generateCommonality> <!-- Rare -->
+	</ThingDef>
+
+</Defs>
